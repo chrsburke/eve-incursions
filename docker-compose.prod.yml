@@ -14,7 +14,7 @@ services:
       init:
         condition: service_completed_successfully
     labels:
-      caddy: eve-incursions.de
+      caddy: gs-incursions.com
       caddy.reverse_proxy: /api* {{upstreams 4001}}
       caddy.@cachedFiles.path: "*.jpg *.jpeg *.png *.gif *.ico *.svg"
       caddy.header: '@cachedFiles Cache-Control "public, max-age=604800, must-revalidate"'
@@ -26,7 +26,7 @@ services:
       init:
         condition: service_completed_successfully
     labels:
-      caddy: eve-incursions.de
+      caddy: gs-incursions.com
       caddy.reverse_proxy: /* {{upstreams 3000}}
       caddy.@cachedFiles.path: "*.jpg *.jpeg *.png *.gif *.ico *.svg"
       caddy.header: '@cachedFiles Cache-Control "public, max-age=604800, must-revalidate"'
@@ -37,7 +37,7 @@ services:
       init:
         condition: service_completed_successfully
     labels:
-      caddy: eve-incursions.de
+      caddy: gs-incursions.com
       caddy.reverse_proxy: /ws {{upstreams 4003}}
 
   mysql:
